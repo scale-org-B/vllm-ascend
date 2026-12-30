@@ -1,0 +1,120 @@
+# Type labels derived from the standard title prefix.
+bug:
+  - '/^\[Bug\]/i'
+documentation:
+  - '/^\[Doc\]/i'
+usage:
+  - '/^\[Usage\]/i'
+installation:
+  - '/^\[Installation\]/i'
+performance:
+  - '/^\[(Performance|Perf)\]/i'
+feature request:
+  - '/^\[Feature\]/i'
+new model:
+  - '/^\[New Model\]/i'
+# Fallback for RFCs created without the issue template, which already adds
+# the RFC label itself.
+rfc:
+  - '/^\[RFC\]/i'
+core-features:
+  - '/((pd|(prefill[- ]?decode))\s+disaggregation|kv cache pool|aclgraph|cpu binding|quantization)/i'
+pd-disaggregation:
+  - '/((pd|(prefill[- ]?decode))\s+disaggregation)/i'
+kv-cache-pool:
+  - '/(kv cache pool)/i'
+aclgraph:
+  - '/(aclgraph)/i'
+cpu-binding:
+  - '/(cpu binding)/i'
+quantization:
+  - '/(quantization)/i'
+advanced-features:
+  - '/(long sequence|dpc|pcp|mtp|speculative decode|\beplb)/i'
+long-seq:
+  - '/(long sequence|dpc|pcp)/i'
+mtp/speculative-decode:
+  - '/(mtp|speculative decode)/i'
+eplb:
+  - '/(\beplb)/i'
+architecture-features:
+  - '/(async scheduler|dplb\b|post.(processing|process)|(sample|sampling)|flashcomm|\b(verl|rl)\b)/i'
+async-scheduler:
+  - '/(async scheduler)/i'
+dplb:
+  - '/(dplb\b)/i'
+post-processing:
+  - '/(post.(processing|process)|(sample|sampling))/i'
+flashcomm:
+  - '/(flashcomm)/i'
+rl:
+  - '/(\b(verl|rl)\b)/i'
+llm-model:
+  - '/(deepseek(?:[- ]*(?:r1|v3(?:\.2)?|v4(?:\.1)?))?\S*|(kimi k2|kimik2|kimi-k2)(?!\.5)|(kimi k2\.5|kimik2\.5|kimi-k2\.5)|kimi[ -]?k3\S*|glm5|glm-5|glm 5|qwen3-next\S*|qwen4\S*|\bglm[- ]?4\.[0-9]+(?![^v\s]*v)\S*)/i'
+deepseek:
+  - '/(deepseek(?:[- ]*(?:r1|v3(?:\.2)?|v4(?:\.1)?))?\S*)/i'
+deepseek-v3.2:
+  - '/(deepseek[ .-]?v3\.2\S*)/i'
+# DeepSeek-V4 and DeepSeek-V4.1 are distinct models; keep their labels apart.
+deepseek-v4:
+  - '/(deepseek[ .-]?v4(?!\.1)\S*|dsv4(?!\.))/i'
+deepseek-v4.1:
+  - '/(deepseek[ .-]?v4\.1\S*|dsv4\.1)/i'
+kimi-k2:
+  - '/((kimi k2|kimik2|kimi-k2)(?!\.5))/i'
+kimi-k2.5:
+  - '/((kimi k2\.5|kimik2\.5|kimi-k2\.5))/i'
+kimi-k3:
+  - '/(kimi[ -]?k3\S*)/i'
+glm-5:
+  - '/(glm5|glm-5|glm 5)/i'
+qwen3-next:
+  - '/(qwen3-next\S*)/i'
+qwen4:
+  - '/(qwen4\S*)/i'
+glm-4:
+  - '/(\bglm[- ]?4\.[0-9]+(?![^v\s]*v)\S*)/i'
+gqa-model:
+  - '/(qwen3.(?:235b|480b)\S*|qwen3.(?:32b|8b|30b)\S*|minimax\S*)/i'
+qwen3-moe:
+  - '/(qwen3.(?:235b|480b)\S*)/i'
+qwen3-dense:
+  - '/(qwen3.(?:32b|8b|30b)\S*)/i'
+minimax:
+  - '/(minimax\S*)/i'
+multi-modality-generate:
+  - '/(seedance\S*|seedream\S*|\bwan\d[\d.]*|hunyuan\S*|fLux\S*|kimi k2\.5|kimi-k2\.5|kimik2\.5|qwen-image\S*)/i'
+wan:
+  - '/(\bwan\d[\d.]*)/i'
+hunyuan:
+  - '/(hunyuan\S*)/i'
+multimodal-understanding:
+  - '/(glm-?4\.\S*v\b|qwen3\.5\S*|deepseek-ocr\S*)/i'
+glm-4v:
+  - '/(glm-?4\.\S*v\b)/i'
+qwen3.5:
+  - '/(qwen3\.5\S*)/i'
+qwen3.6:
+  - '/(qwen3\.6\S*)/i'
+qwen3.8-flash-next:
+  - '/(qwen3\.8\S*)/i'
+qwen3-vl:
+  - '/(qwen3[ .-]?vl\S*)/i'
+qwen3-omni:
+  - '/(qwen3-Omni\S*)/i'
+qwen3-embedding:
+  - '/(qwen3[ .-]?embedding\S*)/i'
+qwen2.5-vl:
+  - '/(qwen2\.5[ .-]?vl\S*)/i'
+deepseek-ocr:
+  - '/(deepseek-ocr\S*)/i'
+audio-model:
+  - '/(qwen3-tts\S*)/i'
+mrv2:
+  - '/(\bmrv2\b)/i'
+multimodal-unified-autoregress:
+  - '/(hunyuan\S*|\bemu\S*)/i'
+paddle:
+  - '/(paddle\S*)/i'
+310p:
+  - '/(310p\S*)/i'
